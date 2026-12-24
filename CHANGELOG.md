@@ -11,6 +11,10 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - Refactor application.
 - Raise the minimum system version to macOS 12, the oldest that current Xcode versions can build for.
 
+### Fixed
+
+- Fix broken relative symlinks when a folder name of the destination path also appears deeper in the source path.
+
 ## [0.10.6] - 2022-02-16
 
 ### Fixed
