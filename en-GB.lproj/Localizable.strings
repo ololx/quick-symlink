@@ -32,3 +32,9 @@
 
 /* Class = "NSMenuItem"; */
 "PATH_STRATEGY_OPTION" = "Use relative path";
+
+/* Class = "NSAlert"; */
+"LINK_FAILURE_TITLE" = "Could not create the link";
+
+/* Class = "NSAlert"; */
+"MOVED_WITHOUT_LINK_MESSAGE" = "“%1$@” was moved to “%2$@”, but no link could be put in its place. %3$@";

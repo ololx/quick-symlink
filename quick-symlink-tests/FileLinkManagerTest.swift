@@ -97,7 +97,7 @@ class FileLinkManagerTest: XCTestCase {
             let source = self.makeFile("from-\(relative)/q/f.txt");
             let target = self.makeDirectory("q/\(relative)").appendingPathComponent("f.txt");
             
-            SoftLinkManager().replaceWith(of: source, with: target);
+            XCTAssertNoThrow(try SoftLinkManager().replaceWith(of: source, with: target));
             
             XCTAssertNil(self.destination(of: target), "the moved file is a real file");
             XCTAssertEqual(self.content(of: target), "from-\(relative)/q/f.txt");
@@ -112,7 +112,7 @@ class FileLinkManagerTest: XCTestCase {
         let source = self.root.appendingPathComponent("from/folder");
         let target = self.makeDirectory("to").appendingPathComponent("folder");
         
-        SoftLinkManager().replaceWith(of: source, with: target);
+        XCTAssertNoThrow(try SoftLinkManager().replaceWith(of: source, with: target));
         
         XCTAssertEqual(self.content(of: target.appendingPathComponent("f.txt")), "from/folder/f.txt");
         XCTAssertEqual(self.content(of: source.appendingPathComponent("f.txt")), "from/folder/f.txt");
@@ -122,7 +122,7 @@ class FileLinkManagerTest: XCTestCase {
         let source = self.makeFile("from/f.txt");
         let target = self.makeFile("to/f.txt");
         
-        SoftLinkManager().replaceWith(of: source, with: target);
+        XCTAssertThrowsError(try SoftLinkManager().replaceWith(of: source, with: target));
         
         XCTAssertNil(self.destination(of: source));
         XCTAssertEqual(self.content(of: source), "from/f.txt");
@@ -134,10 +134,23 @@ class FileLinkManagerTest: XCTestCase {
         let source = self.root.appendingPathComponent("folder");
         let target = self.makeDirectory("folder/inner").appendingPathComponent("folder");
         
-        SoftLinkManager().replaceWith(of: source, with: target);
+        XCTAssertThrowsError(try SoftLinkManager().replaceWith(of: source, with: target));
         
         XCTAssertNil(self.destination(of: source));
         XCTAssertEqual(self.content(of: file), "folder/f.txt");
+    }
+    
+    func test_replaceWithSoftLink_whenLinkFailsAfterMove_thenErrorTellsWhereTheFileIs() {
+        class FailingLinkManager: SoftLinkManager {
+            override func linkWith(of: URL!, with: URL!) throws { throw CocoaError(.fileWriteNoPermission); }
+        }
+        let source = self.makeFile("from/f.txt");
+        let target = self.makeDirectory("to").appendingPathComponent("f.txt");
+        
+        XCTAssertThrowsError(try FailingLinkManager().replaceWith(of: source, with: target)) { error in
+            XCTAssertEqual((error as? MovedWithoutLinkError)?.target, target);
+        };
+        XCTAssertEqual(self.content(of: target), "from/f.txt");
     }
     
     // MARK: - Helpers
@@ -164,7 +177,7 @@ class FileLinkManagerTest: XCTestCase {
     
     private func link(_ manager: FileLinkManager, _ source: URL, into directory: URL) -> URL {
         let target: URL = manager.getTargetPath(source, to: directory);
-        manager.linkWith(of: source, with: target);
+        XCTAssertNoThrow(try manager.linkWith(of: source, with: target));
         
         return target;
     }

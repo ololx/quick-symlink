@@ -32,9 +32,9 @@ public class CreateLinkAction: Action {
             target.append(self.finderController.targetedURL()!);
         }
         
-        for path in target {
+        LinkFailureAlert.forEach(target) { path in
             let targetPath = self.fileLinkManager.getTargetPath(path, to: path == self.finderController.targetedURL()! ? path :  path.deletingLastPathComponent());
-            self.fileLinkManager.linkWith(of: path, with: targetPath);
-        }
+            try self.fileLinkManager.linkWith(of: path, with: targetPath);
+        };
     }
 }

@@ -28,18 +28,10 @@ public class ReplaceWithLinkAction: Action {
             return;
         }
         
-        let pasteboard = NSPasteboard.init(name: NSPasteboard.Name.init(rawValue: "qs"));
-        let pathsFromClipboard = pasteboard.string(forType: NSPasteboard.PasteboardType.string) ?? "";
-        if pathsFromClipboard.isEmpty {
-            return;
-        }
-        pasteboard.clearContents();
-        
-        let paths = pathsFromClipboard.components(separatedBy: ";");
-        for path in paths {
+        LinkFailureAlert.forEach(CopiedPaths().take()) { path in
             let pathUrl = URL(fileURLWithPath: path);
             let targetPath = self.fileLinkManager.getTargetPath(pathUrl, to: target);
-            self.fileLinkManager.replaceWith(of: pathUrl, with: targetPath);
-        }
+            try self.fileLinkManager.replaceWith(of: pathUrl, with: targetPath);
+        };
     }
 }

@@ -121,24 +121,24 @@ In order to install it is quite simple to:
    open quick-symlink.app
    ```
 
-4. Open up `System Preferences > Extensions` and enable the follows extensions:
-  4.1. `quick-symlink-extension` - for the symlink actions.
-  4.2. `hard-link-actions-extension` - for the hard link actions.
+4. Open up `System Settings > General > Login Items & Extensions` (on macOS 12: `System Preferences > Extensions`) and enable the follows Finder extensions:
+  4.1. `symlink actions` - for the symlink actions.
+  4.2. `hard link actions` - for the hard link actions.
 
 **Otherwise, it's possible to install and remove the extention using the actual extension bundled into the app.**
 
 1. To install and approve the extension, run this:
 
 ```bash
-pluginkit -a quick-symlink.app/Contents/PlugIns/quick-symlink-extension.appex/
-pluginkit -a quick-symlink.app/Contents/PlugIns/hard-link-action-extension.appex/
+pluginkit -a quick-symlink.app/Contents/PlugIns/soft-link-actions-extension.appex/
+pluginkit -a quick-symlink.app/Contents/PlugIns/hard-link-actions-extension.appex/
 ```
 
 2. To remove it, run this:
 
 ```bash
-pluginkit -r quick-symlink.app/Contents/PlugIns/quick-symlink-extension.appex/
-pluginkit -r quick-symlink.app/Contents/PlugIns/hard-link-action-extension.appex/
+pluginkit -r quick-symlink.app/Contents/PlugIns/soft-link-actions-extension.appex/
+pluginkit -r quick-symlink.app/Contents/PlugIns/hard-link-actions-extension.appex/
 ```
 
 5. [OPTIONAL] Check/Uncheck the checkbox on the Application window "Use relative path for symlink" to use the relative path instead absolute path for the creating symlinks. **By default it's enabled**

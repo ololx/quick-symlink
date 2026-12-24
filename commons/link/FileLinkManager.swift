@@ -11,9 +11,9 @@ import FinderSync
 
 public protocol FileLinkManager {
     
-    func linkWith(of: URL!, with: URL!);
+    func linkWith(of: URL!, with: URL!) throws;
     
-    func replaceWith(of: URL!, with: URL!);
+    func replaceWith(of: URL!, with: URL!) throws;
 }
 
 public extension FileLinkManager {
@@ -53,41 +53,33 @@ public extension FileLinkManager {
 
 public class SoftLinkManager: FileLinkManager {
     
-    public func linkWith(of: URL!, with: URL!) {
-        do {
-            try FileManager.default.createSymbolicLink(at: with!, withDestinationURL: self.getDestinationPath(of: of, with: with));
-        } catch let error as NSError {
-            NSLog("FileManager.createSymbolicLink() failed to create file: %@", error.description as NSString);
-        }
+    public func linkWith(of: URL!, with: URL!) throws {
+        try FileManager.default.createSymbolicLink(at: with!, withDestinationURL: self.getDestinationPath(of: of, with: with));
     }
     
-    public func replaceWith(of: URL!, with: URL!) {
+    public func replaceWith(of: URL!, with: URL!) throws {
+        //FIXME: Add checking for existance of file & resolving this case with symply pastle link
+        try FileManager.default.moveItem(at: of, to: with);
         do {
-            //FIXME: Add checking for existance of file & resolving this case with symply pastle link
-            try FileManager.default.moveItem(at: of, to: with);
-            try FileManager.default.createSymbolicLink(at: of, withDestinationURL: self.getDestinationPath(of: with, with: of));
-        } catch let error as NSError {
-            NSLog("FileManager.createSymbolicLink() failed to create file: %@", error.description as NSString);
+            try self.linkWith(of: with, with: of);
+        } catch {
+            throw MovedWithoutLinkError(source: of, target: with, reason: error);
         }
     }
 }
 
 public class HardLinkManager: FileLinkManager {
     
-    public func linkWith(of: URL!, with: URL!) {
-        do {
-            try FileManager.default.linkItem(at: of, to: with);
-        } catch let error as NSError {
-            NSLog("FileManager.createSymbolicLink() failed to create file: %@", error.description as NSString);
-        }
+    public func linkWith(of: URL!, with: URL!) throws {
+        try FileManager.default.linkItem(at: of, to: with);
     }
     
-    public func replaceWith(of: URL!, with: URL!) {
+    public func replaceWith(of: URL!, with: URL!) throws {
+        try FileManager.default.moveItem(at: of, to: with);
         do {
-            try FileManager.default.moveItem(at: of, to: with);
-            try FileManager.default.linkItem(at: with, to: of);
-        } catch let error as NSError {
-            NSLog("FileManager.createSymbolicLink() failed to create file: %@", error.description as NSString);
+            try self.linkWith(of: with, with: of);
+        } catch {
+            throw MovedWithoutLinkError(source: of, target: with, reason: error);
         }
     }
 }

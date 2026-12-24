@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased] - yyyy-mm-dd
 
+### Added
+
+- Show a message when a link could not be created, instead of failing silently.
+
 ### Changed
 
 - Refactor application.
@@ -15,6 +19,8 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ### Fixed
 
+- Fix copying of paths that contain a semicolon.
+- Fix the extension names in the installing instructions.
 - Fix broken relative symlinks when a folder name of the destination path also appears deeper in the source path.
 
 ## [0.10.6] - 2022-02-16

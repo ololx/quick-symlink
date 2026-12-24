@@ -32,3 +32,9 @@
 
 /* Class = "NSMenuItem"; */
 "PATH_STRATEGY_OPTION" = "Использовать относительный путь";
+
+/* Class = "NSAlert"; */
+"LINK_FAILURE_TITLE" = "Не удалось создать ссылку";
+
+/* Class = "NSAlert"; */
+"MOVED_WITHOUT_LINK_MESSAGE" = "«%1$@» перемещён в «%2$@», но ссылку на него создать не удалось. %3$@";
