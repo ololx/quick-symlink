@@ -1,0 +1,40 @@
+/*
+ Localizable.strings
+ quick-symlink
+
+ Created by Alexander A. Kropotin on 15/07/2021.
+ Copyright © 2021 Alexander A. Kropotin. All rights reserved.
+ */
+
+/* Class = "NSMenuItem"; */
+"SOFT_LINK_ACTIONS_EXTENTION_NAME" = "Aktionen mit Symlinks";
+
+/* Class = "NSMenuItem"; */
+"SOFT_LINK_ACTIONS_EXTENTION_TOOL_TIP" = "Symlinks für ausgewählte Dateien und Ordner erstellen";
+
+/* Class = "NSMenuItem"; */
+"HARD_LINK_ACTIONS_EXTENTION_NAME" = "Aktionen mit Hardlinks";
+
+/* Class = "NSMenuItem"; */
+"HARD_LINK_ACTIONS_EXTENTION_TOOL_TIP" = "Hardlinks für ausgewählte Dateien und Ordner erstellen";
+
+/* Class = "NSMenuItem"; */
+"COPY_PATH_ACTION_NAME" = "Pfad von hier kopieren";
+
+/* Class = "NSMenuItem"; */
+"PASTE_LINK_ACTION_NAME" = "Link hier einsetzen";
+
+/* Class = "NSMenuItem"; */
+"REPLACE_WITH_LINK_ACTION_NAME" = "Hierher bewegen und durch Link ersetzen";
+
+/* Class = "NSMenuItem"; */
+"CREATE_LINK_ACTION_NAME" = "Link erstellen";
+
+/* Class = "NSMenuItem"; */
+"PATH_STRATEGY_OPTION" = "Relativen Pfad verwenden";
+
+/* Class = "NSAlert"; */
+"LINK_FAILURE_TITLE" = "Der Link konnte nicht erstellt werden";
+
+/* Class = "NSAlert"; */
+"MOVED_WITHOUT_LINK_MESSAGE" = "„%1$@“ wurde nach „%2$@“ bewegt, aber an der alten Stelle konnte kein Link erstellt werden. %3$@";

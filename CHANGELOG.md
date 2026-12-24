@@ -9,6 +9,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 ### Added
 
 - Show a message when a link could not be created, instead of failing silently.
+- Add German localization.
 
 ### Changed
 

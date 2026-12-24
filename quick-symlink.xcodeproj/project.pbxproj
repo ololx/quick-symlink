@@ -139,9 +139,11 @@
 		A3F1C0A2002F0A000100D1A0 /* LinkFailureAlert.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LinkFailureAlert.swift; sourceTree = "<group>"; };
 		A3DC974B26F4659200B506D4 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Main.strings; sourceTree = "<group>"; };
 		A3DC974C26F465C400B506D4 /* en-GB */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "en-GB"; path = "en-GB.lproj/Main.strings"; sourceTree = "<group>"; };
+		A3F1C0C062F0A000100D1A00 /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = de; path = de.lproj/Main.strings; sourceTree = "<group>"; };
 		A3DC974D26F465CA00B506D4 /* ru */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ru; path = ru.lproj/Main.strings; sourceTree = "<group>"; };
 		A3DC975526F4662F00B506D4 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
 		A3DC975726F4663100B506D4 /* en-GB */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "en-GB"; path = "en-GB.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		A3F1C0C052F0A000100D1A00 /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = de; path = de.lproj/Localizable.strings; sourceTree = "<group>"; };
 		A3DC975826F4663200B506D4 /* ru */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ru; path = ru.lproj/Localizable.strings; sourceTree = "<group>"; };
 		A3DC975926F4663F00B506D4 /* Base */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = Base; path = Base.lproj/Localizable.strings; sourceTree = "<group>"; };
 		A3DC975B26F4A3B800B506D4 /* QuickSymlinkDefaults.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickSymlinkDefaults.swift; sourceTree = "<group>"; };
@@ -433,6 +435,7 @@
 				Base,
 				"en-GB",
 				ru,
+				de,
 			);
 			mainGroup = A30B9A9E265CA63300ACAA63;
 			productRefGroup = A30B9AA8265CA63300ACAA63 /* Products */;
@@ -591,6 +594,7 @@
 				A30B9AB1265CA63300ACAA63 /* Base */,
 				A3DC974B26F4659200B506D4 /* en */,
 				A3DC974C26F465C400B506D4 /* en-GB */,
+				A3F1C0C062F0A000100D1A00 /* de */,
 				A3DC974D26F465CA00B506D4 /* ru */,
 			);
 			name = Main.storyboard;
@@ -601,6 +605,7 @@
 			children = (
 				A3DC975526F4662F00B506D4 /* en */,
 				A3DC975726F4663100B506D4 /* en-GB */,
+				A3F1C0C052F0A000100D1A00 /* de */,
 				A3DC975826F4663200B506D4 /* ru */,
 				A3DC975926F4663F00B506D4 /* Base */,
 			);
