@@ -37,7 +37,7 @@ The Quick Symlink is a `Finder extension`  which provides a `contextual menu ite
 
 ##  📖 About
 
-The Quick Symlink is a Finder Extension  which allows to create symbolic links of selected folders or files. It could be called by right-clicking on selected folders or files and selecting `Quick Symlink` from the contextual menu. **It is a remaster of the other project - `create-symlink`; for more details see https://github.com/ololx/create-symlink.**
+The Quick Symlink is a Finder Extension  which allows to create symbolic links of selected folders or files. It could be called by right-clicking on selected folders or files and selecting `Actions with symlinks` or `Actions with hard links` from the contextual menu. **It is a remaster of the other project - `create-symlink`; for more details see https://github.com/ololx/create-symlink.**
 
 ### Motivation
 
@@ -168,44 +168,44 @@ This tool allows to:
     <summary>Create symlinks in the current directory</summary>
 1. Select folders or files for which a symbolic link is needed.<br/>
 2. Call the contextual menu by the right-clicking on selected.<br/>
-3. Select menu item `Symlink actions --> Create symlink for`.<br/>
+3. Select menu item `Actions with symlinks --> Create link`.<br/>
 </details>
 
 <details close>
     <summary>Create symlinks in another directory</summary>
 1. Select folders or files for which a symbolic link is needed.<br/>
 2. Call the contextual menu by the right-clicking on selected.<br/>
-3. Select menu item `Symlink actions --> Copy path from here`.<br/>
+3. Select menu item `Actions with symlinks --> Copy path from here`.<br/>
 4. Go to a destination folder.<br/>
-5. Call the contextual menu by right-clicking on the filder.<br/>
-6. Select menu item `Symlink actions --> Paste to here`.<br/>
+5. Call the contextual menu by right-clicking on the folder.<br/>
+6. Select menu item `Actions with symlinks --> Paste link to here`.<br/>
 </details>
 
 <details close>
     <summary>Replace objects with symbolic links</summary>
 1. Select folders or files for which a symbolic link is needed.<br/>
 2. Call the contextual menu by the right-clicking on selected.<br/>
-3. Select menu item `Symlink actions --> Copy to clipboard`.<br/>
+3. Select menu item `Actions with symlinks --> Copy path from here`.<br/>
 4. Go to a destination folder.<br/>
-5. Call the contextual menu by right-clicking on the filder.<br/>
-6. Select menu item `Symlink actions --> Move it here and replace with a link`.<br/>
+5. Call the contextual menu by right-clicking on the folder.<br/>
+6. Select menu item `Actions with symlinks --> Move here and replace with link`.<br/>
 </details>
 
 <details close>
     <summary>Create hard links in the current directory</summary>
-1. Select folders or files for which a symbolic link is needed.<br/>
+1. Select folders or files for which a hard link is needed.<br/>
 2. Call the contextual menu by the right-clicking on selected.<br/>
-3. Select menu item `Hard link actions --> Create symlink for`.<br/>
+3. Select menu item `Actions with hard links --> Create link`.<br/>
 </details>
 
 <details close>
-    <summary>Create symlinks in another directory</summary>
-1. Select folders or files for which a symbolic link is needed.<br/>
+    <summary>Create hard links in another directory</summary>
+1. Select folders or files for which a hard link is needed.<br/>
 2. Call the contextual menu by the right-clicking on selected.<br/>
-3. Select menu item `Hard link actions --> Copy path from here`.<br/>
+3. Select menu item `Actions with hard links --> Copy path from here`.<br/>
 4. Go to a destination folder.<br/>
-5. Call the contextual menu by right-clicking on the filder.<br/>
-6. Select menu item `Hard link actions --> Paste to here`.<br/>
+5. Call the contextual menu by right-clicking on the folder.<br/>
+6. Select menu item `Actions with hard links --> Paste link to here`.<br/>
 </details>
 
 ## 🛠 Built With
