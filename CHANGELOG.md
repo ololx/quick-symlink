@@ -10,6 +10,8 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 - Refactor application.
 - Raise the minimum system version to macOS 12, the oldest that current Xcode versions can build for.
+- Put the team identifier in front of the app group in signed builds, so the app and the extension share the settings.
+- Set the version in one place, the project build settings.
 
 ### Fixed
 
