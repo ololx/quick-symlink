@@ -9,6 +9,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 ### Changed
 
 - Refactor application.
+- Raise the minimum system version to macOS 12, the oldest that current Xcode versions can build for.
 
 ## [0.10.6] - 2022-02-16
 

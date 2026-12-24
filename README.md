@@ -20,7 +20,7 @@ The Quick Symlink is a `Finder extension`  which provides a `contextual menu ite
 
 ![repo_size](https://img.shields.io/github/repo-size/ololx/quick-symlink?style=flat&logo=github) ![languages_code_size](https://img.shields.io/github/languages/code-size/ololx/quick-symlink?style=flat&logo=github) ![languages_count](https://img.shields.io/github/languages/count/ololx/quick-symlink?style=flat&logo=github) ![languages_top](https://img.shields.io/github/languages/top/ololx/quick-symlink?style=flat&logo=github)
 
-![platform](https://img.shields.io/badge/platform-OS_X_10.10+-important?style=flat)
+![platform](https://img.shields.io/badge/platform-macOS_12+-important?style=flat)
 
 ## 📇 Table of Contents
 
@@ -91,12 +91,12 @@ These instructions allow to get a copy of this project and run it on a local mac
 
 Before using it, make sure that follows software are installed on the local machine:
 
-- **[OS X 10.10+](https://www.apple.com/ru/macos/what-is/)** - the operating system under which the extention is executing.
+- **[macOS 12+](https://www.apple.com/ru/macos/what-is/)** - the operating system under which the extention is executing.
 
 If any of the listed programs is not installed, then it can be installed by instruction as described below.
 
-1. #### OS X 10.10+
-    - Install macOS 10.10+  by [this](https://support.apple.com/ht201372) instruction.
+1. #### macOS 12+
+    - Install macOS 12+  by [this](https://support.apple.com/ht201372) instruction.
 
 ### Installing
 
