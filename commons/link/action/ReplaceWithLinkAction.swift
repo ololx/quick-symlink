@@ -21,17 +21,16 @@ public class ReplaceWithLinkAction: Action {
     }
     
     public func execute() {
-        //Get selected folder path
         guard let target = self.finderController.targetedURL() else {
-            NSLog("FinderSync() failed to obtain targeted URL: %@");
-            
             return;
         }
-        
-        LinkFailureAlert.forEach(CopiedPaths().take()) { path in
-            let pathUrl = URL(fileURLWithPath: path);
-            let targetPath = self.fileLinkManager.getTargetPath(pathUrl, to: target);
-            try self.fileLinkManager.replaceWith(of: pathUrl, with: targetPath);
+
+        let paths = CopiedPaths.init().take().map { URL.init(fileURLWithPath: $0) };
+
+        LinkFailureAlert.forEach(paths) { [fileLinkManager] pathUrl in
+            let targetPath = fileLinkManager.getTargetPath(pathUrl, to: target);
+
+            try fileLinkManager.replaceWith(of: pathUrl, with: targetPath);
         };
     }
 }

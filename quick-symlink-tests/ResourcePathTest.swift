@@ -46,24 +46,24 @@ class ResourcePathTest: XCTestCase {
         
         XCTAssert(relativePath.toUriString() == "./../../c1/d1", "The relative path is wrong");
     }
-    
+
     func test_relativize_whenFirstDifferentDirectoryIsAlsoNestedInCurrentDirectory_thenReturnPathFromGeneralDirectory() {
         let currentUri: URL = URL.init(string: "/a/p/q/f")!;
         let otherUri: URL = URL.init(string: "/a/q/r")!;
-        
+
         let relativePath: Path = ResourcePath.of(url: currentUri)
             .relativize(to: ResourcePath.of(url: otherUri));
-        
+
         XCTAssertEqual(relativePath.toUriString(), "./../../p/q/f", "The relative path is wrong");
     }
-    
+
     func test_relativize_whenDirectoryNameIsRepeated_thenReturnPathFromGeneralDirectory() {
         let currentUri: URL = URL.init(string: "/a/a/b")!;
         let otherUri: URL = URL.init(string: "/a/b/a")!;
-        
+
         let relativePath: Path = ResourcePath.of(url: currentUri)
             .relativize(to: ResourcePath.of(url: otherUri));
-        
+
         XCTAssertEqual(relativePath.toUriString(), "./../../a/b", "The relative path is wrong");
     }
 }

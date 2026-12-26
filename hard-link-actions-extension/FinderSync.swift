@@ -92,7 +92,7 @@ class FinderSync: FIFinderSync {
         );
         quickSymlinkMenu.addItem(pastleSymlinkFromClipboardMenuItem);
         
-        if CopiedPaths().isEmpty {
+        if (CopiedPaths.init().isEmpty) {
             pastleSymlinkFromClipboardMenuItem.isEnabled = false;
         }
         

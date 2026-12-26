@@ -8,14 +8,16 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ### Added
 
-- Show a message when a link could not be created, instead of failing silently.
+- Retry transient file errors up to five attempts per step in the background.
+- Try to return a moved item if creating its replacement link fails. Keep both paths for inspection if the move is incomplete.
+- Show a single report for failed items with all paths, attempt history and a Show in Finder action.
 - Add German localization.
 
 ### Changed
 
 - Refactor application.
 - Raise the minimum system version to macOS 12, the oldest that current Xcode versions can build for.
-- Put the team identifier in front of the app group in signed builds, so the app and the extension share the settings.
+- Use a team-prefixed app group in signed builds and carry over the saved relative path preference when the old group is accessible.
 - Set the version in one place, the project build settings.
 
 ### Fixed

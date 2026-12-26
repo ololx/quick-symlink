@@ -18,15 +18,6 @@ public protocol FileLinkManager {
 
 public extension FileLinkManager {
     
-    func getDestinationPath(of: URL!, with: URL!) -> URL! {
-        var destinationPath: Path = ResourcePath.of(url: of);
-        if (QuickSymlinkDefaults(key: "relative-path-strategy", defaultValue: true).get()) {
-            destinationPath = destinationPath.relativize(to: ResourcePath.of(url: with?.deletingLastPathComponent()));
-        }
-        
-        return destinationPath.toUrl();
-    }
-    
     func getTargetPath(_ from: URL!, to: URL!) -> URL! {
         let originSourceName = from.absoluteURL.deletingPathExtension().lastPathComponent;
         let fileType = from.absoluteURL.pathExtension;
@@ -52,34 +43,51 @@ public extension FileLinkManager {
 }
 
 public class SoftLinkManager: FileLinkManager {
-    
-    public func linkWith(of: URL!, with: URL!) throws {
-        try FileManager.default.createSymbolicLink(at: with!, withDestinationURL: self.getDestinationPath(of: of, with: with));
+
+    private let relativePath: QuickSymlinkDefaults<Bool>;
+
+    init(relativePath: QuickSymlinkDefaults<Bool> = QuickSymlinkDefaults(
+        key: "relative-path-strategy", defaultValue: true
+    )) {
+        self.relativePath = relativePath;
     }
-    
-    public func replaceWith(of: URL!, with: URL!) throws {
-        //FIXME: Add checking for existance of file & resolving this case with symply pastle link
-        try FileManager.default.moveItem(at: of, to: with);
-        do {
-            try self.linkWith(of: with, with: of);
-        } catch {
-            throw MovedWithoutLinkError(source: of, target: with, reason: error);
+
+    public func getDestinationPath(of: URL!, with: URL!) -> URL! {
+        var destinationPath: Path = ResourcePath.of(url: of);
+        if (self.relativePath.get()) {
+            destinationPath = destinationPath.relativize(to: ResourcePath.of(url: with?.deletingLastPathComponent()));
         }
+
+        return destinationPath.toUrl();
+    }
+
+    func createLink(_ source: URL, _ target: URL) throws {
+        try FileManager.default.createSymbolicLink(
+            at: target,
+            withDestinationURL: self.getDestinationPath(of: source, with: target)
+        );
+    }
+
+    public func linkWith(of: URL!, with: URL!) throws {
+        try LinkOperation.init().run(from: of, to: with, replacing: false, link: self.createLink);
+    }
+
+    public func replaceWith(of: URL!, with: URL!) throws {
+        try LinkOperation.init().run(from: of, to: with, replacing: true, link: self.createLink);
     }
 }
 
 public class HardLinkManager: FileLinkManager {
-    
-    public func linkWith(of: URL!, with: URL!) throws {
-        try FileManager.default.linkItem(at: of, to: with);
+
+    func createLink(_ source: URL, _ target: URL) throws {
+        try FileManager.default.linkItem(at: source, to: target);
     }
-    
+
+    public func linkWith(of: URL!, with: URL!) throws {
+        try LinkOperation.init().run(from: of, to: with, replacing: false, link: self.createLink);
+    }
+
     public func replaceWith(of: URL!, with: URL!) throws {
-        try FileManager.default.moveItem(at: of, to: with);
-        do {
-            try self.linkWith(of: with, with: of);
-        } catch {
-            throw MovedWithoutLinkError(source: of, target: with, reason: error);
-        }
+        try LinkOperation.init().run(from: of, to: with, replacing: true, link: self.createLink);
     }
 }

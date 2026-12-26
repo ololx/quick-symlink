@@ -37,4 +37,23 @@
 "LINK_FAILURE_TITLE" = "Could not create the link";
 
 /* Class = "NSAlert"; */
-"MOVED_WITHOUT_LINK_MESSAGE" = "“%1$@” was moved to “%2$@”, but no link could be put in its place. %3$@";
+"LINK_COUNT" = "Links created: %d of %d";
+"LINK_SUMMARY" = "Failed: %d. Check file locations: %d.";
+"LINK_CLOSE" = "Close";
+"LINK_REVEAL" = "Show in Finder";
+"LINK_REVEAL_BOTH" = "Show both folders";
+"LINK_HISTORY" = "Show attempt history";
+"LINK_NOT_MOVED" = "Not moved";
+"LINK_NOT_CREATED" = "Link not created";
+"LINK_RESTORED" = "Returned to original folder";
+"LINK_NOT_RESTORED" = "Could not return file";
+"LINK_CHECK_BOTH" = "Check both locations";
+"LINK_PARTIAL" = "The move could not be verified. A copy may be incomplete. Check both locations before retrying.";
+"LINK_LEFT_AT_TARGET" = "The file remains at the destination. Check the original location before moving it back.";
+"LINK_NAME_OCCUPIED" = "The file remains at the destination. The original name is taken. Nothing was overwritten.";
+"LINK_SOURCE" = "Source:";
+"LINK_TARGET" = "Destination:";
+"LINK_MOVE" = "Move";
+"LINK_CREATE" = "Create link";
+"LINK_RESTORE" = "Return file";
+"LINK_OK" = "Done";

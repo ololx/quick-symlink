@@ -18,17 +18,16 @@ public class CopyPathAction: Action {
     }
     
     public func execute() {
-        //Get all selected path
         guard var target = self.finderController.selectedItemURLs() else {
             NSLog("FinderSync() failed to obtain targeted URLs: %@");
-            
+
             return;
         }
-        
+
         if (target.isEmpty) {
             target.append(self.finderController.targetedURL()!);
         }
-        
-        CopiedPaths().write(target.map { $0.path });
+
+        CopiedPaths.init().write(target.map { $0.path });
     }
 }

@@ -37,4 +37,23 @@
 "LINK_FAILURE_TITLE" = "Der Link konnte nicht erstellt werden";
 
 /* Class = "NSAlert"; */
-"MOVED_WITHOUT_LINK_MESSAGE" = "„%1$@“ wurde nach „%2$@“ bewegt, aber an der alten Stelle konnte kein Link erstellt werden. %3$@";
+"LINK_COUNT" = "Erstellte Links: %d von %d";
+"LINK_SUMMARY" = "Fehler: %d. Speicherort prüfen: %d.";
+"LINK_CLOSE" = "Schließen";
+"LINK_REVEAL" = "Im Finder zeigen";
+"LINK_REVEAL_BOTH" = "Beide Ordner zeigen";
+"LINK_HISTORY" = "Verlauf anzeigen";
+"LINK_NOT_MOVED" = "Nicht bewegt";
+"LINK_NOT_CREATED" = "Link nicht erstellt";
+"LINK_RESTORED" = "Zurück im ursprünglichen Ordner";
+"LINK_NOT_RESTORED" = "Zurückbewegen nicht möglich";
+"LINK_CHECK_BOTH" = "Beide Speicherorte prüfen";
+"LINK_PARTIAL" = "Der Vorgang konnte nicht überprüft werden. Eine Kopie ist möglicherweise unvollständig. Prüfe vor einem neuen Versuch beide Speicherorte.";
+"LINK_LEFT_AT_TARGET" = "Die Datei ist am Ziel geblieben. Prüfe den ursprünglichen Pfad vor dem Zurückbewegen.";
+"LINK_NAME_OCCUPIED" = "Die Datei ist am Ziel geblieben. Der ursprüngliche Name ist bereits belegt. Es wurde nichts überschrieben.";
+"LINK_SOURCE" = "Quelle:";
+"LINK_TARGET" = "Ziel:";
+"LINK_MOVE" = "Bewegen";
+"LINK_CREATE" = "Link erstellen";
+"LINK_RESTORE" = "Zurückbewegen";
+"LINK_OK" = "Fertig";
