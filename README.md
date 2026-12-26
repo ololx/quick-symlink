@@ -34,7 +34,7 @@ The Quick Symlink is a `Finder extension`  which provides a `contextual menu ite
 - [Contributing](#-contributing-)
 - [Code of Conduct](#-code-of-conduct-)
 - [Versioning](#-versioning-)
-- [Authors](#-authors-)
+- [Author and Contributors](#authors)
 - [Licensing](#-licensing-)
 
 ##  📖 About
@@ -227,9 +227,14 @@ In order to ensure that all is welcoming, please review and abide by the [code o
 
 For the versioning is used [Semantic Versioning](http://semver.org/). For the versions available, see the [changelog](CHANGELOG.md) or the tags on this repository.
 
-## ©️ Authors
+<a name="authors"></a>
 
-* **Alexander A. Kropotin** - *Initial work* - [ololx](https://github.com/ololx).
+## 🤝 Author and Contributors
+
+| Role | Name | Contribution |
+| --- | --- | --- |
+| Author | **Alexander A. Kropotin** ([@ololx](https://github.com/ololx)) | Created and maintains Quick Symlink. |
+| Contributor | **Harald Striepe** ([@hstriepe](https://github.com/hstriepe)) with Claude | Fixed relative symlinks and path handling for names containing semicolons. Added error reporting and German localization in [PR #25](https://github.com/ololx/quick-symlink/pull/25). |
 
 ## 🔏 Licensing
 
