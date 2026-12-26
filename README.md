@@ -10,6 +10,8 @@
 
 # Quick Symlink
 
+**Version** [`0.11.0-SNAPSHOT`](CHANGELOG.md)
+
 The Quick Symlink is a `Finder extension`  which provides a `contextual menu item` for the symbolic links (and other links) creation on macOS. 
 
 [![tag](https://img.shields.io/github/v/tag/ololx/quick-symlink?style=flat&include_prereleases&logo=github)](https://github.com/ololx/quick-symlink/tags) [![release](https://img.shields.io/github/v/release/ololx/quick-symlink?style=flat&include_prereleases&logo=github)](https://github.com/ololx/quick-symlink/releases)
