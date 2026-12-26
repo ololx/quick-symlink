@@ -12,6 +12,9 @@
 		A307B41A26D22116002EEF58 /* ResourcePath.swift in Sources */ = {isa = PBXBuildFile; fileRef = A307B41926D22116002EEF58 /* ResourcePath.swift */; };
 		A307B41B26D22116002EEF58 /* ResourcePath.swift in Sources */ = {isa = PBXBuildFile; fileRef = A307B41926D22116002EEF58 /* ResourcePath.swift */; };
 		A307B42F26D2563B002EEF58 /* ResourcePathTest.swift in Sources */ = {isa = PBXBuildFile; fileRef = A307B42E26D2563B002EEF58 /* ResourcePathTest.swift */; };
+		A3F1C0022F0A000100D1A001 /* FileLinkManagerTest.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3F1C0012F0A000100D1A001 /* FileLinkManagerTest.swift */; };
+		A3F1C0122F0A000100D1A001 /* LinkActionSupportTest.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3F1C0112F0A000100D1A001 /* LinkActionSupportTest.swift */; };
+		A3F1C0222F0A000100D1A001 /* QuickSymlinkDefaultsTest.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3F1C0212F0A000100D1A001 /* QuickSymlinkDefaultsTest.swift */; };
 		A307B43026D257C5002EEF58 /* ResourcePath.swift in Sources */ = {isa = PBXBuildFile; fileRef = A307B41926D22116002EEF58 /* ResourcePath.swift */; };
 		A307B43126D257CA002EEF58 /* Path.swift in Sources */ = {isa = PBXBuildFile; fileRef = A307B41626D21E39002EEF58 /* Path.swift */; };
 		A30B9AAB265CA63300ACAA63 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A30B9AAA265CA63300ACAA63 /* AppDelegate.swift */; };
@@ -33,6 +36,9 @@
 		A345C9C526A0B49C004FBF0F /* PasteLinkAction.swift in Sources */ = {isa = PBXBuildFile; fileRef = A345C9C426A0B49C004FBF0F /* PasteLinkAction.swift */; };
 		A345C9C826A0B552004FBF0F /* ReplaceWithLinkAction.swift in Sources */ = {isa = PBXBuildFile; fileRef = A345C9C726A0B552004FBF0F /* ReplaceWithLinkAction.swift */; };
 		A34F677227B561D90092BA64 /* FileLinkManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A36F9B0526DFAC27009E95CE /* FileLinkManager.swift */; };
+		A3F1C0A1012F0A000100D1A0 /* CopiedPaths.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3F1C0A1002F0A000100D1A0 /* CopiedPaths.swift */; };
+		A3F1C0A2012F0A000100D1A0 /* LinkFailureAlert.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3F1C0A2002F0A000100D1A0 /* LinkFailureAlert.swift */; };
+		A3F1C0A3012F0A000100D1A0 /* LinkOperation.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3F1C0A3002F0A000100D1A0 /* LinkOperation.swift */; };
 		A34F677327B561FC0092BA64 /* QuickSymlinkDefaults.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3DC975B26F4A3B800B506D4 /* QuickSymlinkDefaults.swift */; };
 		A34F677527B563570092BA64 /* Config.swift in Sources */ = {isa = PBXBuildFile; fileRef = A34F677427B563570092BA64 /* Config.swift */; };
 		A34F677627B563570092BA64 /* Config.swift in Sources */ = {isa = PBXBuildFile; fileRef = A34F677427B563570092BA64 /* Config.swift */; };
@@ -40,7 +46,13 @@
 		A34F677827B563570092BA64 /* Config.swift in Sources */ = {isa = PBXBuildFile; fileRef = A34F677427B563570092BA64 /* Config.swift */; };
 		A35AF46726F51A0B009546C3 /* QuickSymlinkDefaults.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3DC975B26F4A3B800B506D4 /* QuickSymlinkDefaults.swift */; };
 		A36F9B0626DFAC27009E95CE /* FileLinkManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A36F9B0526DFAC27009E95CE /* FileLinkManager.swift */; };
+		A3F1C0A1022F0A000100D1A0 /* CopiedPaths.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3F1C0A1002F0A000100D1A0 /* CopiedPaths.swift */; };
+		A3F1C0A2022F0A000100D1A0 /* LinkFailureAlert.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3F1C0A2002F0A000100D1A0 /* LinkFailureAlert.swift */; };
+		A3F1C0A3022F0A000100D1A0 /* LinkOperation.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3F1C0A3002F0A000100D1A0 /* LinkOperation.swift */; };
 		A36F9B0726DFB127009E95CE /* FileLinkManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A36F9B0526DFAC27009E95CE /* FileLinkManager.swift */; };
+		A3F1C0A1032F0A000100D1A0 /* CopiedPaths.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3F1C0A1002F0A000100D1A0 /* CopiedPaths.swift */; };
+		A3F1C0A2032F0A000100D1A0 /* LinkFailureAlert.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3F1C0A2002F0A000100D1A0 /* LinkFailureAlert.swift */; };
+		A3F1C0A3032F0A000100D1A0 /* LinkOperation.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3F1C0A3002F0A000100D1A0 /* LinkOperation.swift */; };
 		A3DC975226F4662F00B506D4 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = A3DC975626F4662F00B506D4 /* Localizable.strings */; };
 		A3DC975326F4662F00B506D4 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = A3DC975626F4662F00B506D4 /* Localizable.strings */; };
 		A3DC975426F4662F00B506D4 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = A3DC975626F4662F00B506D4 /* Localizable.strings */; };
@@ -49,6 +61,9 @@
 		A3E4D35526E0FD2900C9F175 /* FinderSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3E4D35426E0FD2900C9F175 /* FinderSync.swift */; };
 		A3E4D35A26E0FD2900C9F175 /* hard-link-actions-extension.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = A3E4D35226E0FD2900C9F175 /* hard-link-actions-extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		A3E4D35E26E0FEE700C9F175 /* FileLinkManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A36F9B0526DFAC27009E95CE /* FileLinkManager.swift */; };
+		A3F1C0A1042F0A000100D1A0 /* CopiedPaths.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3F1C0A1002F0A000100D1A0 /* CopiedPaths.swift */; };
+		A3F1C0A2042F0A000100D1A0 /* LinkFailureAlert.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3F1C0A2002F0A000100D1A0 /* LinkFailureAlert.swift */; };
+		A3F1C0A3042F0A000100D1A0 /* LinkOperation.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3F1C0A3002F0A000100D1A0 /* LinkOperation.swift */; };
 		A3E4D35F26E0FEEA00C9F175 /* Action.swift in Sources */ = {isa = PBXBuildFile; fileRef = A345C9BE26A0B200004FBF0F /* Action.swift */; };
 		A3E4D36026E0FEED00C9F175 /* CopyPathAction.swift in Sources */ = {isa = PBXBuildFile; fileRef = A345C9C126A0B30F004FBF0F /* CopyPathAction.swift */; };
 		A3E4D36126E0FEEF00C9F175 /* PasteLinkAction.swift in Sources */ = {isa = PBXBuildFile; fileRef = A345C9C426A0B49C004FBF0F /* PasteLinkAction.swift */; };
@@ -103,6 +118,9 @@
 		A307B42426D255FB002EEF58 /* quick-symlink-tests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "quick-symlink-tests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		A307B42826D255FB002EEF58 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		A307B42E26D2563B002EEF58 /* ResourcePathTest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResourcePathTest.swift; sourceTree = "<group>"; };
+		A3F1C0012F0A000100D1A001 /* FileLinkManagerTest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileLinkManagerTest.swift; sourceTree = "<group>"; };
+		A3F1C0112F0A000100D1A001 /* LinkActionSupportTest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LinkActionSupportTest.swift; sourceTree = "<group>"; };
+		A3F1C0212F0A000100D1A001 /* QuickSymlinkDefaultsTest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickSymlinkDefaultsTest.swift; sourceTree = "<group>"; };
 		A30B9AA7265CA63300ACAA63 /* quick-symlink.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "quick-symlink.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		A30B9AAA265CA63300ACAA63 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		A30B9AAC265CA63300ACAA63 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
@@ -123,11 +141,16 @@
 		A345C9C726A0B552004FBF0F /* ReplaceWithLinkAction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReplaceWithLinkAction.swift; sourceTree = "<group>"; };
 		A34F677427B563570092BA64 /* Config.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Config.swift; sourceTree = "<group>"; };
 		A36F9B0526DFAC27009E95CE /* FileLinkManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileLinkManager.swift; sourceTree = "<group>"; };
+		A3F1C0A1002F0A000100D1A0 /* CopiedPaths.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CopiedPaths.swift; sourceTree = "<group>"; };
+		A3F1C0A2002F0A000100D1A0 /* LinkFailureAlert.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LinkFailureAlert.swift; sourceTree = "<group>"; };
+		A3F1C0A3002F0A000100D1A0 /* LinkOperation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LinkOperation.swift; sourceTree = "<group>"; };
 		A3DC974B26F4659200B506D4 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Main.strings; sourceTree = "<group>"; };
 		A3DC974C26F465C400B506D4 /* en-GB */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "en-GB"; path = "en-GB.lproj/Main.strings"; sourceTree = "<group>"; };
+		A3F1C0C062F0A000100D1A00 /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = de; path = de.lproj/Main.strings; sourceTree = "<group>"; };
 		A3DC974D26F465CA00B506D4 /* ru */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ru; path = ru.lproj/Main.strings; sourceTree = "<group>"; };
 		A3DC975526F4662F00B506D4 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
 		A3DC975726F4663100B506D4 /* en-GB */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "en-GB"; path = "en-GB.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		A3F1C0C052F0A000100D1A00 /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = de; path = de.lproj/Localizable.strings; sourceTree = "<group>"; };
 		A3DC975826F4663200B506D4 /* ru */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ru; path = ru.lproj/Localizable.strings; sourceTree = "<group>"; };
 		A3DC975926F4663F00B506D4 /* Base */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = Base; path = Base.lproj/Localizable.strings; sourceTree = "<group>"; };
 		A3DC975B26F4A3B800B506D4 /* QuickSymlinkDefaults.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickSymlinkDefaults.swift; sourceTree = "<group>"; };
@@ -195,6 +218,9 @@
 			children = (
 				A307B42826D255FB002EEF58 /* Info.plist */,
 				A307B42E26D2563B002EEF58 /* ResourcePathTest.swift */,
+				A3F1C0012F0A000100D1A001 /* FileLinkManagerTest.swift */,
+				A3F1C0112F0A000100D1A001 /* LinkActionSupportTest.swift */,
+				A3F1C0212F0A000100D1A001 /* QuickSymlinkDefaultsTest.swift */,
 			);
 			path = "quick-symlink-tests";
 			sourceTree = "<group>";
@@ -262,6 +288,9 @@
 			children = (
 				A307B41426D21DBE002EEF58 /* action */,
 				A36F9B0526DFAC27009E95CE /* FileLinkManager.swift */,
+				A3F1C0A1002F0A000100D1A0 /* CopiedPaths.swift */,
+				A3F1C0A2002F0A000100D1A0 /* LinkFailureAlert.swift */,
+				A3F1C0A3002F0A000100D1A0 /* LinkOperation.swift */,
 			);
 			path = link;
 			sourceTree = "<group>";
@@ -415,6 +444,7 @@
 				Base,
 				"en-GB",
 				ru,
+				de,
 			);
 			mainGroup = A30B9A9E265CA63300ACAA63;
 			productRefGroup = A30B9AA8265CA63300ACAA63 /* Products */;
@@ -475,8 +505,14 @@
 				A34F677327B561FC0092BA64 /* QuickSymlinkDefaults.swift in Sources */,
 				A307B43026D257C5002EEF58 /* ResourcePath.swift in Sources */,
 				A34F677227B561D90092BA64 /* FileLinkManager.swift in Sources */,
+				A3F1C0A1012F0A000100D1A0 /* CopiedPaths.swift in Sources */,
+				A3F1C0A2012F0A000100D1A0 /* LinkFailureAlert.swift in Sources */,
+				A3F1C0A3012F0A000100D1A0 /* LinkOperation.swift in Sources */,
 				A34F677727B563570092BA64 /* Config.swift in Sources */,
 				A307B42F26D2563B002EEF58 /* ResourcePathTest.swift in Sources */,
+				A3F1C0022F0A000100D1A001 /* FileLinkManagerTest.swift in Sources */,
+				A3F1C0122F0A000100D1A001 /* LinkActionSupportTest.swift in Sources */,
+				A3F1C0222F0A000100D1A001 /* QuickSymlinkDefaultsTest.swift in Sources */,
 				A307B43126D257CA002EEF58 /* Path.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -497,6 +533,9 @@
 				A34F677527B563570092BA64 /* Config.swift in Sources */,
 				A345C9C526A0B49C004FBF0F /* PasteLinkAction.swift in Sources */,
 				A36F9B0626DFAC27009E95CE /* FileLinkManager.swift in Sources */,
+				A3F1C0A1022F0A000100D1A0 /* CopiedPaths.swift in Sources */,
+				A3F1C0A2022F0A000100D1A0 /* LinkFailureAlert.swift in Sources */,
+				A3F1C0A3022F0A000100D1A0 /* LinkOperation.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -514,6 +553,9 @@
 				A30D4A4D26A0C18B00BA775B /* Action.swift in Sources */,
 				A30D4A4A26A0C14400BA775B /* CopyPathAction.swift in Sources */,
 				A36F9B0726DFB127009E95CE /* FileLinkManager.swift in Sources */,
+				A3F1C0A1032F0A000100D1A0 /* CopiedPaths.swift in Sources */,
+				A3F1C0A2032F0A000100D1A0 /* LinkFailureAlert.swift in Sources */,
+				A3F1C0A3032F0A000100D1A0 /* LinkOperation.swift in Sources */,
 				A34F677627B563570092BA64 /* Config.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -532,6 +574,9 @@
 				A3E4D36126E0FEEF00C9F175 /* PasteLinkAction.swift in Sources */,
 				A3E4D36526E0FF8600C9F175 /* Path.swift in Sources */,
 				A3E4D35E26E0FEE700C9F175 /* FileLinkManager.swift in Sources */,
+				A3F1C0A1042F0A000100D1A0 /* CopiedPaths.swift in Sources */,
+				A3F1C0A2042F0A000100D1A0 /* LinkFailureAlert.swift in Sources */,
+				A3F1C0A3042F0A000100D1A0 /* LinkOperation.swift in Sources */,
 				A34F677827B563570092BA64 /* Config.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -563,6 +608,7 @@
 				A30B9AB1265CA63300ACAA63 /* Base */,
 				A3DC974B26F4659200B506D4 /* en */,
 				A3DC974C26F465C400B506D4 /* en-GB */,
+				A3F1C0C062F0A000100D1A00 /* de */,
 				A3DC974D26F465CA00B506D4 /* ru */,
 			);
 			name = Main.storyboard;
@@ -573,6 +619,7 @@
 			children = (
 				A3DC975526F4662F00B506D4 /* en */,
 				A3DC975726F4663100B506D4 /* en-GB */,
+				A3F1C0C052F0A000100D1A00 /* de */,
 				A3DC975826F4663200B506D4 /* ru */,
 				A3DC975926F4663F00B506D4 /* Base */,
 			);
@@ -590,7 +637,7 @@
 				COMBINE_HIDPI_IMAGES = YES;
 				INFOPLIST_FILE = "quick-symlink-tests/Info.plist";
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @loader_path/../Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = 10.10;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "org.ololx.quick-symlink-tests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 4.0;
@@ -606,7 +653,7 @@
 				COMBINE_HIDPI_IMAGES = YES;
 				INFOPLIST_FILE = "quick-symlink-tests/Info.plist";
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @loader_path/../Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = 10.10;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "org.ololx.quick-symlink-tests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 4.0;
@@ -646,6 +693,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_IDENTITY = "-";
 				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
@@ -663,7 +711,8 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				MACOSX_DEPLOYMENT_TARGET = 10.10;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MARKETING_VERSION = 0.11.0;
 				MTL_ENABLE_DEBUG_INFO = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = macosx;
@@ -704,6 +753,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_IDENTITY = "-";
 				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -715,7 +765,8 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				MACOSX_DEPLOYMENT_TARGET = 10.10;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MARKETING_VERSION = 0.11.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				SDKROOT = macosx;
 				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
@@ -732,7 +783,7 @@
 				COMBINE_HIDPI_IMAGES = YES;
 				INFOPLIST_FILE = "quick-symlink/Info.plist";
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = 10.10;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "io.github.ololx.quick-symlink";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 4.0;
@@ -749,7 +800,7 @@
 				COMBINE_HIDPI_IMAGES = YES;
 				INFOPLIST_FILE = "quick-symlink/Info.plist";
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = 10.10;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "io.github.ololx.quick-symlink";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 4.0;
@@ -764,7 +815,7 @@
 				COMBINE_HIDPI_IMAGES = YES;
 				INFOPLIST_FILE = "soft-link-actions-extension/Info.plist";
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @executable_path/../../../../Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = 10.10;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "io.github.ololx.quick-symlink.soft-link-actions-extension";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
@@ -780,7 +831,7 @@
 				COMBINE_HIDPI_IMAGES = YES;
 				INFOPLIST_FILE = "soft-link-actions-extension/Info.plist";
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @executable_path/../../../../Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = 10.10;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "io.github.ololx.quick-symlink.soft-link-actions-extension";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
@@ -796,7 +847,7 @@
 				COMBINE_HIDPI_IMAGES = YES;
 				INFOPLIST_FILE = "hard-link-actions-extension/Info.plist";
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @executable_path/../../../../Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = 10.10;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "io.github.ololx.quick-symlink.hard-link-actions-extension";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
@@ -812,7 +863,7 @@
 				COMBINE_HIDPI_IMAGES = YES;
 				INFOPLIST_FILE = "hard-link-actions-extension/Info.plist";
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @executable_path/../../../../Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = 10.10;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "io.github.ololx.quick-symlink.hard-link-actions-extension";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;

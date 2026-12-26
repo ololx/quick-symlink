@@ -29,24 +29,22 @@ public class ResourcePath: Path {
     }
     
     public func relativize(to other: Path!) -> Path! {
-        var pathFragments = self.uriFragments;
-        var targetPathFragments = other.getPathFragments();
+        let pathFragments: [String] = self.uriFragments;
+        let targetPathFragments: [String] = other.getPathFragments();
         
-        var destinationPath = URL.init(string: "./")!;
-        for targetPathFragment in targetPathFragments! {
-            if (!(pathFragments?.contains(targetPathFragment))!) {
-                break;
-            }
-            
-            pathFragments?.remove(at: 0);
-            targetPathFragments?.remove(at: 0);
+        // Count the leading fragments that both paths share, position by position
+        var commonCount = 0;
+        while commonCount < min(pathFragments.count, targetPathFragments.count)
+            && pathFragments[commonCount] == targetPathFragments[commonCount] {
+            commonCount += 1;
         }
         
-        for _ in targetPathFragments! {
+        var destinationPath = URL.init(string: "./")!;
+        for _ in targetPathFragments.dropFirst(commonCount) {
             destinationPath.appendPathComponent("../");
         }
         
-        for pathFragment in pathFragments! {
+        for pathFragment in pathFragments.dropFirst(commonCount) {
             destinationPath.appendPathComponent(pathFragment);
         }
         

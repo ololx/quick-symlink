@@ -6,6 +6,8 @@
 	<true/>
 	<key>com.apple.security.application-groups</key>
 	<array>
+		<string>$(TeamIdentifierPrefix)io.github.ololx.QuickSymlink</string>
+		<!-- Read preferences saved before the team prefix was added. -->
 		<string>io.github.ololx.QuickSymlink</string>
 	</array>
 	<key>com.apple.security.folders.user-selected.read-write</key>

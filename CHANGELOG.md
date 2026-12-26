@@ -4,11 +4,27 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](http://keepachangelog.com/) and this project adheres to [Semantic Versioning](http://semver.org/).
 
-## [Unreleased] - yyyy-mm-dd
+## [0.11.0-SNAPSHOT]
+
+### Added
+
+- Retry transient file errors up to five attempts per step in the background.
+- Try to return a moved item if creating its replacement link fails. Keep both paths for inspection if the move is incomplete.
+- Show a single report for failed items with all paths, attempt history and a Show in Finder action.
+- Add German localization.
 
 ### Changed
 
 - Refactor application.
+- Raise the minimum system version to macOS 12, the oldest that current Xcode versions can build for.
+- Use a team-prefixed app group in signed builds and carry over the saved relative path preference when the old group is accessible.
+- Set the version in one place, the project build settings.
+
+### Fixed
+
+- Fix copying of paths that contain a semicolon.
+- Fix the extension and menu names in the README.
+- Fix broken relative symlinks when a folder name of the destination path also appears deeper in the source path.
 
 ## [0.10.6] - 2022-02-16
 

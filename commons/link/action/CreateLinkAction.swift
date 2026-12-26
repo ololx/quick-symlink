@@ -21,20 +21,19 @@ public class CreateLinkAction: Action {
     }
     
     public func execute() {
-        //Get all selected path
-        guard var target = self.finderController.selectedItemURLs() else {
-            NSLog("FinderSync() failed to obtain targeted URLs: %@");
-            
+        // Finder's selection and target are valid only during the menu action.
+        guard let selection = self.finderController.selectedItemURLs(),
+              let directory = self.finderController.targetedURL() else {
             return;
         }
-        
-        if (target.isEmpty) {
-            target.append(self.finderController.targetedURL()!);
-        }
-        
-        for path in target {
-            let targetPath = self.fileLinkManager.getTargetPath(path, to: path == self.finderController.targetedURL()! ? path :  path.deletingLastPathComponent());
-            self.fileLinkManager.linkWith(of: path, with: targetPath);
-        }
+
+        let items = selection.isEmpty ? [directory] : selection;
+
+        LinkFailureAlert.forEach(items) { [fileLinkManager] path in
+            let parent = path == directory ? directory : path.deletingLastPathComponent();
+            let targetPath = fileLinkManager.getTargetPath(path, to: parent);
+
+            try fileLinkManager.linkWith(of: path, with: targetPath);
+        };
     }
 }

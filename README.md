@@ -10,6 +10,8 @@
 
 # Quick Symlink
 
+**Version** [`0.11.0-SNAPSHOT`](CHANGELOG.md)
+
 The Quick Symlink is a `Finder extension`  which provides a `contextual menu item` for the symbolic links (and other links) creation on macOS. 
 
 [![tag](https://img.shields.io/github/v/tag/ololx/quick-symlink?style=flat&include_prereleases&logo=github)](https://github.com/ololx/quick-symlink/tags) [![release](https://img.shields.io/github/v/release/ololx/quick-symlink?style=flat&include_prereleases&logo=github)](https://github.com/ololx/quick-symlink/releases)
@@ -20,7 +22,7 @@ The Quick Symlink is a `Finder extension`  which provides a `contextual menu ite
 
 ![repo_size](https://img.shields.io/github/repo-size/ololx/quick-symlink?style=flat&logo=github) ![languages_code_size](https://img.shields.io/github/languages/code-size/ololx/quick-symlink?style=flat&logo=github) ![languages_count](https://img.shields.io/github/languages/count/ololx/quick-symlink?style=flat&logo=github) ![languages_top](https://img.shields.io/github/languages/top/ololx/quick-symlink?style=flat&logo=github)
 
-![platform](https://img.shields.io/badge/platform-OS_X_10.10+-important?style=flat)
+![platform](https://img.shields.io/badge/platform-macOS_12+-important?style=flat)
 
 ## 📇 Table of Contents
 
@@ -37,7 +39,7 @@ The Quick Symlink is a `Finder extension`  which provides a `contextual menu ite
 
 ##  📖 About
 
-The Quick Symlink is a Finder Extension  which allows to create symbolic links of selected folders or files. It could be called by right-clicking on selected folders or files and selecting `Quick Symlink` from the contextual menu. **It is a remaster of the other project - `create-symlink`; for more details see https://github.com/ololx/create-symlink.**
+The Quick Symlink is a Finder Extension  which allows to create symbolic links of selected folders or files. It could be called by right-clicking on selected folders or files and selecting `Actions with symlinks` or `Actions with hard links` from the contextual menu. **It is a remaster of the other project - `create-symlink`; for more details see https://github.com/ololx/create-symlink.**
 
 ### Motivation
 
@@ -91,12 +93,12 @@ These instructions allow to get a copy of this project and run it on a local mac
 
 Before using it, make sure that follows software are installed on the local machine:
 
-- **[OS X 10.10+](https://www.apple.com/ru/macos/what-is/)** - the operating system under which the extention is executing.
+- **[macOS 12+](https://www.apple.com/ru/macos/what-is/)** - the operating system under which the extention is executing.
 
 If any of the listed programs is not installed, then it can be installed by instruction as described below.
 
-1. #### OS X 10.10+
-    - Install macOS 10.10+  by [this](https://support.apple.com/ht201372) instruction.
+1. #### macOS 12+
+    - Install macOS 12+  by [this](https://support.apple.com/ht201372) instruction.
 
 ### Installing
 
@@ -121,24 +123,24 @@ In order to install it is quite simple to:
    open quick-symlink.app
    ```
 
-4. Open up `System Preferences > Extensions` and enable the follows extensions:
-  4.1. `quick-symlink-extension` - for the symlink actions.
-  4.2. `hard-link-actions-extension` - for the hard link actions.
+4. Open up `System Settings > General > Login Items & Extensions` (on macOS 12: `System Preferences > Extensions`) and enable the follows Finder extensions:
+  4.1. `symlink actions` - for the symlink actions.
+  4.2. `hard link actions` - for the hard link actions.
 
 **Otherwise, it's possible to install and remove the extention using the actual extension bundled into the app.**
 
 1. To install and approve the extension, run this:
 
 ```bash
-pluginkit -a quick-symlink.app/Contents/PlugIns/quick-symlink-extension.appex/
-pluginkit -a quick-symlink.app/Contents/PlugIns/hard-link-action-extension.appex/
+pluginkit -a quick-symlink.app/Contents/PlugIns/soft-link-actions-extension.appex/
+pluginkit -a quick-symlink.app/Contents/PlugIns/hard-link-actions-extension.appex/
 ```
 
 2. To remove it, run this:
 
 ```bash
-pluginkit -r quick-symlink.app/Contents/PlugIns/quick-symlink-extension.appex/
-pluginkit -r quick-symlink.app/Contents/PlugIns/hard-link-action-extension.appex/
+pluginkit -r quick-symlink.app/Contents/PlugIns/soft-link-actions-extension.appex/
+pluginkit -r quick-symlink.app/Contents/PlugIns/hard-link-actions-extension.appex/
 ```
 
 5. [OPTIONAL] Check/Uncheck the checkbox on the Application window "Use relative path for symlink" to use the relative path instead absolute path for the creating symlinks. **By default it's enabled**
@@ -168,44 +170,44 @@ This tool allows to:
     <summary>Create symlinks in the current directory</summary>
 1. Select folders or files for which a symbolic link is needed.<br/>
 2. Call the contextual menu by the right-clicking on selected.<br/>
-3. Select menu item `Symlink actions --> Create symlink for`.<br/>
+3. Select menu item `Actions with symlinks --> Create link`.<br/>
 </details>
 
 <details close>
     <summary>Create symlinks in another directory</summary>
 1. Select folders or files for which a symbolic link is needed.<br/>
 2. Call the contextual menu by the right-clicking on selected.<br/>
-3. Select menu item `Symlink actions --> Copy path from here`.<br/>
+3. Select menu item `Actions with symlinks --> Copy path from here`.<br/>
 4. Go to a destination folder.<br/>
-5. Call the contextual menu by right-clicking on the filder.<br/>
-6. Select menu item `Symlink actions --> Paste to here`.<br/>
+5. Call the contextual menu by right-clicking on the folder.<br/>
+6. Select menu item `Actions with symlinks --> Paste link to here`.<br/>
 </details>
 
 <details close>
     <summary>Replace objects with symbolic links</summary>
 1. Select folders or files for which a symbolic link is needed.<br/>
 2. Call the contextual menu by the right-clicking on selected.<br/>
-3. Select menu item `Symlink actions --> Copy to clipboard`.<br/>
+3. Select menu item `Actions with symlinks --> Copy path from here`.<br/>
 4. Go to a destination folder.<br/>
-5. Call the contextual menu by right-clicking on the filder.<br/>
-6. Select menu item `Symlink actions --> Move it here and replace with a link`.<br/>
+5. Call the contextual menu by right-clicking on the folder.<br/>
+6. Select menu item `Actions with symlinks --> Move here and replace with link`.<br/>
 </details>
 
 <details close>
     <summary>Create hard links in the current directory</summary>
-1. Select folders or files for which a symbolic link is needed.<br/>
+1. Select folders or files for which a hard link is needed.<br/>
 2. Call the contextual menu by the right-clicking on selected.<br/>
-3. Select menu item `Hard link actions --> Create symlink for`.<br/>
+3. Select menu item `Actions with hard links --> Create link`.<br/>
 </details>
 
 <details close>
-    <summary>Create symlinks in another directory</summary>
-1. Select folders or files for which a symbolic link is needed.<br/>
+    <summary>Create hard links in another directory</summary>
+1. Select folders or files for which a hard link is needed.<br/>
 2. Call the contextual menu by the right-clicking on selected.<br/>
-3. Select menu item `Hard link actions --> Copy path from here`.<br/>
+3. Select menu item `Actions with hard links --> Copy path from here`.<br/>
 4. Go to a destination folder.<br/>
-5. Call the contextual menu by right-clicking on the filder.<br/>
-6. Select menu item `Hard link actions --> Paste to here`.<br/>
+5. Call the contextual menu by right-clicking on the folder.<br/>
+6. Select menu item `Actions with hard links --> Paste link to here`.<br/>
 </details>
 
 ## 🛠 Built With

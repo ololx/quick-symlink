@@ -1,0 +1,59 @@
+/*
+ Localizable.strings
+ quick-symlink
+
+ Created by Alexander A. Kropotin on 15/07/2021.
+ Copyright © 2021 Alexander A. Kropotin. All rights reserved.
+ */
+
+/* Class = "NSMenuItem"; */
+"SOFT_LINK_ACTIONS_EXTENTION_NAME" = "Aktionen mit Symlinks";
+
+/* Class = "NSMenuItem"; */
+"SOFT_LINK_ACTIONS_EXTENTION_TOOL_TIP" = "Symlinks für ausgewählte Dateien und Ordner erstellen";
+
+/* Class = "NSMenuItem"; */
+"HARD_LINK_ACTIONS_EXTENTION_NAME" = "Aktionen mit Hardlinks";
+
+/* Class = "NSMenuItem"; */
+"HARD_LINK_ACTIONS_EXTENTION_TOOL_TIP" = "Hardlinks für ausgewählte Dateien und Ordner erstellen";
+
+/* Class = "NSMenuItem"; */
+"COPY_PATH_ACTION_NAME" = "Pfad von hier kopieren";
+
+/* Class = "NSMenuItem"; */
+"PASTE_LINK_ACTION_NAME" = "Link hier einsetzen";
+
+/* Class = "NSMenuItem"; */
+"REPLACE_WITH_LINK_ACTION_NAME" = "Hierher bewegen und durch Link ersetzen";
+
+/* Class = "NSMenuItem"; */
+"CREATE_LINK_ACTION_NAME" = "Link erstellen";
+
+/* Class = "NSMenuItem"; */
+"PATH_STRATEGY_OPTION" = "Relativen Pfad verwenden";
+
+/* Class = "NSAlert"; */
+"LINK_FAILURE_TITLE" = "Der Link konnte nicht erstellt werden";
+
+/* Class = "NSAlert"; */
+"LINK_COUNT" = "Erstellte Links: %d von %d";
+"LINK_SUMMARY" = "Fehler: %d. Speicherort prüfen: %d.";
+"LINK_CLOSE" = "Schließen";
+"LINK_REVEAL" = "Im Finder zeigen";
+"LINK_REVEAL_BOTH" = "Beide Ordner zeigen";
+"LINK_HISTORY" = "Verlauf anzeigen";
+"LINK_NOT_MOVED" = "Nicht bewegt";
+"LINK_NOT_CREATED" = "Link nicht erstellt";
+"LINK_RESTORED" = "Zurück im ursprünglichen Ordner";
+"LINK_NOT_RESTORED" = "Zurückbewegen nicht möglich";
+"LINK_CHECK_BOTH" = "Beide Speicherorte prüfen";
+"LINK_PARTIAL" = "Der Vorgang konnte nicht überprüft werden. Eine Kopie ist möglicherweise unvollständig. Prüfe vor einem neuen Versuch beide Speicherorte.";
+"LINK_LEFT_AT_TARGET" = "Die Datei ist am Ziel geblieben. Prüfe den ursprünglichen Pfad vor dem Zurückbewegen.";
+"LINK_NAME_OCCUPIED" = "Die Datei ist am Ziel geblieben. Der ursprüngliche Name ist bereits belegt. Es wurde nichts überschrieben.";
+"LINK_SOURCE" = "Quelle:";
+"LINK_TARGET" = "Ziel:";
+"LINK_MOVE" = "Bewegen";
+"LINK_CREATE" = "Link erstellen";
+"LINK_RESTORE" = "Zurückbewegen";
+"LINK_OK" = "Fertig";
