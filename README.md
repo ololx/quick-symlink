@@ -18,7 +18,7 @@ The Quick Symlink is a `Finder extension`  which provides a `contextual menu ite
 
 [![osslifecycle](https://img.shields.io/osslifecycle/ololx/quick-symlink?style=flat)](OSSMETADATA) [![last_commit](https://img.shields.io/github/last-commit/ololx/quick-symlink?style=flat&logo=github)](https://github.com/ololx/quick-symlink/commits) [![release_date](https://img.shields.io/github/release-date/ololx/quick-symlink?style=flat&logo=github)](https://github.com/ololx/quick-symlink/releases)
 
-[![licence](https://img.shields.io/github/license/ololx/quick-symlink?style=flat)](LICENCE) [![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-2.1-4baaaa.svg?style=flat)](CODE_OF_CONDUCT.md) [![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fololx%2Fquick-symlink.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Fololx%2Fquick-symlink?ref=badge_shield)
+[![licence](https://img.shields.io/github/license/ololx/quick-symlink?style=flat)](LICENSE) [![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-2.1-4baaaa.svg?style=flat)](CODE_OF_CONDUCT.md) [![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fololx%2Fquick-symlink.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Fololx%2Fquick-symlink?ref=badge_shield)
 
 ![repo_size](https://img.shields.io/github/repo-size/ololx/quick-symlink?style=flat&logo=github) ![languages_code_size](https://img.shields.io/github/languages/code-size/ololx/quick-symlink?style=flat&logo=github) ![languages_count](https://img.shields.io/github/languages/count/ololx/quick-symlink?style=flat&logo=github) ![languages_top](https://img.shields.io/github/languages/top/ololx/quick-symlink?style=flat&logo=github)
 
@@ -26,16 +26,16 @@ The Quick Symlink is a `Finder extension`  which provides a `contextual menu ite
 
 ## 📇 Table of Contents
 
-- [About](#-about-)
-- [Demo](#-demo-)
-- [Features](#-feature-)
-- [Getting Started](#-getting-started-)
-- [Built With](#-built-with-)
-- [Contributing](#-contributing-)
-- [Code of Conduct](#-code-of-conduct-)
-- [Versioning](#-versioning-)
+- [About](#-about)
+- [Demo](#-demo)
+- [Features](#-features)
+- [Getting Started](#-getting-started)
+- [Built With](#-built-with)
+- [Contributing](#-contributing)
+- [Code of Conduct](#-code-of-conduct)
+- [Versioning](#-versioning)
 - [Author and Contributors](#authors)
-- [Licensing](#-licensing-)
+- [Licensing](#-licensing)
 
 ##  📖 About
 
@@ -216,8 +216,7 @@ This tool allows to:
 
 ## 🎉 Contributing
 
-If you want to contribute this project - you are welcome and have fun.
-Please visit the [contributing](CONTRIBUTING.md) section for details on this code of conduct, and the process for submitting pull requests.
+See [CONTRIBUTING.md](CONTRIBUTING.md#pull-request-process) for branch names and how to submit a pull request.
 
 ## 📝 Code of Conduct
 
@@ -225,7 +224,8 @@ In order to ensure that all is welcoming, please review and abide by the [code o
 
 ## 🗒 Versioning
 
-For the versioning is used [Semantic Versioning](http://semver.org/). For the versions available, see the [changelog](CHANGELOG.md) or the tags on this repository.
+Quick Symlink follows [Semantic Versioning](https://semver.org/). A version ending in `-SNAPSHOT` is still in development.
+See the [changelog](CHANGELOG.md) for each release and [CONTRIBUTING.md](CONTRIBUTING.md#releases) for the release process.
 
 <a name="authors"></a>
 

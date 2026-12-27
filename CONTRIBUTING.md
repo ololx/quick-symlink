@@ -1,12 +1,9 @@
 # Contributing
 
-🎉 If you want to contribute this project thanks for taking the time on it and wish you to have fun.
-Please do not forget to add a short yourself info in the section [Authors](README.md#authors) after contributing this project.
+Before you start, discuss the change with the maintainer in a GitHub issue or by email.
+If you've already agreed on a change, see [Pull Request Process](#pull-request-process).
 
-When contributing to this repository, please first discuss the change you wish to make via issue,
-email, or any other method with the owners of this repository before making a change. 
-
-Please note this repository have a [code of conduct](CODE_OF_CONDUCT.md), please follow it in all your interactions with the project. 
+Please follow our [code of conduct](CODE_OF_CONDUCT.md).
 
 ## Contributing Factors
 
@@ -98,19 +95,48 @@ Add any other context or screenshots about the feature request here.
 
 ## Pull Request Process
 
-1. Update the [readme](README.md) file and [changelog](#CHANGELOG.md) file with details of changes to the interface, this includes new environment variables, exposed ports, useful file locations and container parameters.
-2. Increase the version numbers in any examples files, the  [readme](README.md) file, the  [changelog](#CHANGELOG.md) file, and also badges (if it is needed) to the new version that this **pull request** would represent. For the versioning is used [Semantic Versioning](http://semver.org/).
-3. You may merge the **pull request** in once you have the sign-off of one or more other developers, or if you do not have permission to do that, you may request the second reviewer to merge it for you.
+Create a short-lived branch from `main` for each change. Open your pull request against `main`.
 
-### Pull Request Checklist
+### Branch names
 
-For any pull request, please refer to this checklist.
+Use `<type>/<short-description>` with lowercase words separated by hyphens.
 
-----
+| Change | Example |
+| --- | --- |
+| Feature | `feat/relative-links` |
+| Bug fix | `fix/paths-with-spaces` |
+| Documentation | `docs/contribution-workflow` |
+| Refactoring | `refactor/link-creation` |
+| Tests | `test/move-rollback` |
+| Maintenance | `chore/update-dependencies` |
+| Release preparation | `release/0.11.0` |
 
-- [ ] Ensure any install or build dependencies are removed before the end of the layer when doing a build.
-- [ ] Make sure you are requesting to **pull a topic/feature/bugfix branch** (right side). Don't request your master!
-- [ ] Make sure you are making a pull request against the **main branch** (left side).
-- [ ] Check the commit's or even all commits' message styles matches the requested structure.
+### Review and merge
 
-----
+Write the PR title as a commit message, e.g. `fix(finder): handle paths with spaces`.
+In the [PR description](.github/pull_request_template.md), explain what changed, why and how you tested it.
+
+If the change affects users, add a short note under the current `-SNAPSHOT` heading in the [changelog](CHANGELOG.md).
+Update the [README](README.md) if the instructions or requirements change. Keep the current version number.
+Please add your name and contribution to [Author and Contributors](README.md#authors).
+
+Once another developer approves the PR, the maintainer uses **Squash and merge**.
+You can keep separate commits during review. The PR lands on `main` as one commit.
+
+## Releases
+
+Only the README and changelog use `-SNAPSHOT`. Xcode always uses a numeric version.
+
+### Example release of 0.11.0
+
+1. Branch off `main` as `release/0.11.0`.
+2. Remove `-SNAPSHOT` from the README and changelog. Add the release date to the changelog heading (`## [0.11.0] - YYYY-MM-DD`).
+3. Check that `MARKETING_VERSION` is `0.11.0` for both Debug and Release. Build the app and run the tests.
+4. Use **Squash and merge** on the release PR. Tag the resulting commit on `main` as `v0.11.0`.
+5. Build from `v0.11.0` and attach the ZIP to the GitHub release. Delete the release branch.
+
+### Next version
+
+Open a separate PR from `chore/next-version`. For example, if the next version is `0.12.0`,
+set `MARKETING_VERSION` to `0.12.0`, update the README to `0.12.0-SNAPSHOT` and add
+`## [0.12.0-SNAPSHOT]` at the top of the changelog.
