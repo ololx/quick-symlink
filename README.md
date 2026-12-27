@@ -234,6 +234,7 @@ See the [changelog](CHANGELOG.md) for each release and [CONTRIBUTING.md](CONTRIB
 | Role | Name | Contribution |
 | --- | --- | --- |
 | Author | **Alexander A. Kropotin** ([@ololx](https://github.com/ololx)) | Created and maintains Quick Symlink. |
+| Contributor | **Tim Hitchins** ([@timtjtim](https://github.com/timtjtim)) | Fixed a typo in the Finder menu item “Copy path from here” in [PR #18](https://github.com/ololx/quick-symlink/pull/18). |
 | Contributor | **Harald Striepe** ([@hstriepe](https://github.com/hstriepe)) with Claude | Fixed relative symlinks and path handling for names containing semicolons. Added error reporting and German localization in [PR #25](https://github.com/ololx/quick-symlink/pull/25). |
 
 ## 🔏 Licensing
