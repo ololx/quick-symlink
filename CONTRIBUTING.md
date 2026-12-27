@@ -1,12 +1,9 @@
 # Contributing
 
-🎉 Thanks for contributing to Quick Symlink! See the [pull request process](#pull-request-process) for branch names and merge instructions.
-Please add a short entry about your contribution to [Author and Contributors](README.md#authors).
+Before you start, discuss the change with the maintainer in a GitHub issue or by email.
+If you've already agreed on a change, see [Pull Request Process](#pull-request-process).
 
-When contributing to this repository, please first discuss the change you wish to make via issue,
-email, or any other method with the owners of this repository before making a change. 
-
-Please note this repository have a [code of conduct](CODE_OF_CONDUCT.md), please follow it in all your interactions with the project. 
+Please follow our [code of conduct](CODE_OF_CONDUCT.md).
 
 ## Contributing Factors
 
@@ -98,7 +95,7 @@ Add any other context or screenshots about the feature request here.
 
 ## Pull Request Process
 
-Start a short-lived branch from the latest `main` for each change. Open a PR back to `main`.
+Create a short-lived branch from `main` for each change. Open your pull request against `main`.
 
 ### Branch names
 
@@ -116,15 +113,30 @@ Use `<type>/<short-description>` with lowercase words separated by hyphens.
 
 ### Review and merge
 
-1. Give the PR a title that can serve as the final commit message, such as `fix(finder): handle paths with spaces`. Use the [PR template](.github/pull_request_template.md) to explain the change and how you verified it.
-2. For user-visible changes, add a short entry under the current `-SNAPSHOT` heading in the [changelog](CHANGELOG.md). Update the [README](README.md) if usage or requirements change. Leave version numbers to the maintainer.
-3. After at least one other developer approves, the maintainer selects **Squash and merge** and checks the final commit message. Each PR becomes one commit on `main`. Contributors can keep their individual commits during review.
+Write the PR title as a commit message, e.g. `fix(finder): handle paths with spaces`.
+In the [PR description](.github/pull_request_template.md), explain what changed, why and how you tested it.
+
+If the change affects users, add a short note under the current `-SNAPSHOT` heading in the [changelog](CHANGELOG.md).
+Update the [README](README.md) if the instructions or requirements change. Keep the current version number.
+Please add your name and contribution to [Author and Contributors](README.md#authors).
+
+Once another developer approves the PR, the maintainer uses **Squash and merge**.
+You can keep separate commits during review. The PR lands on `main` as one commit.
 
 ## Releases
 
-The maintainer chooses versions using [Semantic Versioning](https://semver.org/). This example publishes `0.11.0` and starts work on `0.12.0`.
+Only the README and changelog use `-SNAPSHOT`. Xcode always uses a numeric version.
 
-1. Create `release/0.11.0` from `main`. Set the README version to `0.11.0` and change the changelog heading to `## [0.11.0] - YYYY-MM-DD` using the release date. Verify that Xcode's `MARKETING_VERSION` is `0.11.0` in both Debug and Release.
-2. Build and test the release, then **Squash and merge** the release PR into `main`.
-3. Tag the resulting squash commit on `main` as `v0.11.0`. Build the distribution from that tag and publish it as a GitHub Release. The release branch can now be deleted.
-4. Open a separate PR from `chore/next-version`. Set the README version to `0.12.0-SNAPSHOT`, add a new `## [0.12.0-SNAPSHOT]` heading above the released entries, and set Xcode's `MARKETING_VERSION` to `0.12.0`.
+### Example release of 0.11.0
+
+1. Branch off `main` as `release/0.11.0`.
+2. Remove `-SNAPSHOT` from the README and changelog. Add the release date to the changelog heading (`## [0.11.0] - YYYY-MM-DD`).
+3. Check that `MARKETING_VERSION` is `0.11.0` for both Debug and Release. Build the app and run the tests.
+4. Use **Squash and merge** on the release PR. Tag the resulting commit on `main` as `v0.11.0`.
+5. Build from `v0.11.0` and attach the ZIP to the GitHub release. Delete the release branch.
+
+### Next version
+
+Open a separate PR from `chore/next-version`. For example, if the next version is `0.12.0`,
+set `MARKETING_VERSION` to `0.12.0`, update the README to `0.12.0-SNAPSHOT` and add
+`## [0.12.0-SNAPSHOT]` at the top of the changelog.

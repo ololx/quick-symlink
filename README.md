@@ -216,7 +216,7 @@ This tool allows to:
 
 ## 🎉 Contributing
 
-Contributions are welcome! See the [contributing guide](CONTRIBUTING.md#pull-request-process) for branch names, pull requests and how we use **Squash and merge**.
+See [CONTRIBUTING.md](CONTRIBUTING.md#pull-request-process) for branch names and how to submit a pull request.
 
 ## 📝 Code of Conduct
 
@@ -224,7 +224,8 @@ In order to ensure that all is welcoming, please review and abide by the [code o
 
 ## 🗒 Versioning
 
-Quick Symlink follows [Semantic Versioning](https://semver.org/). The `-SNAPSHOT` suffix marks a version in development. See the [changelog](CHANGELOG.md) for changes and the [release process](CONTRIBUTING.md#releases) for how we tag releases on `main`.
+Quick Symlink follows [Semantic Versioning](https://semver.org/). A version ending in `-SNAPSHOT` is still in development.
+See the [changelog](CHANGELOG.md) for each release and [CONTRIBUTING.md](CONTRIBUTING.md#releases) for the release process.
 
 <a name="authors"></a>
 
