@@ -1,7 +1,7 @@
 # Contributing
 
-🎉 If you want to contribute this project thanks for taking the time on it and wish you to have fun.
-Please do not forget to add a short yourself info in the section [Authors](README.md#authors) after contributing this project.
+🎉 Thanks for contributing to Quick Symlink! See the [pull request process](#pull-request-process) for branch names and merge instructions.
+Please add a short entry about your contribution to [Author and Contributors](README.md#authors).
 
 When contributing to this repository, please first discuss the change you wish to make via issue,
 email, or any other method with the owners of this repository before making a change. 
@@ -98,19 +98,33 @@ Add any other context or screenshots about the feature request here.
 
 ## Pull Request Process
 
-1. Update the [readme](README.md) file and [changelog](#CHANGELOG.md) file with details of changes to the interface, this includes new environment variables, exposed ports, useful file locations and container parameters.
-2. Increase the version numbers in any examples files, the  [readme](README.md) file, the  [changelog](#CHANGELOG.md) file, and also badges (if it is needed) to the new version that this **pull request** would represent. For the versioning is used [Semantic Versioning](http://semver.org/).
-3. You may merge the **pull request** in once you have the sign-off of one or more other developers, or if you do not have permission to do that, you may request the second reviewer to merge it for you.
+Start a short-lived branch from the latest `main` for each change. Open a PR back to `main`.
 
-### Pull Request Checklist
+### Branch names
 
-For any pull request, please refer to this checklist.
+Use `<type>/<short-description>` with lowercase words separated by hyphens.
 
-----
+| Change | Example |
+| --- | --- |
+| Feature | `feat/relative-links` |
+| Bug fix | `fix/paths-with-spaces` |
+| Documentation | `docs/contribution-workflow` |
+| Refactoring | `refactor/link-creation` |
+| Tests | `test/move-rollback` |
+| Maintenance | `chore/update-dependencies` |
+| Release preparation | `release/0.11.0` |
 
-- [ ] Ensure any install or build dependencies are removed before the end of the layer when doing a build.
-- [ ] Make sure you are requesting to **pull a topic/feature/bugfix branch** (right side). Don't request your master!
-- [ ] Make sure you are making a pull request against the **main branch** (left side).
-- [ ] Check the commit's or even all commits' message styles matches the requested structure.
+### Review and merge
 
-----
+1. Give the PR a title that can serve as the final commit message, such as `fix(finder): handle paths with spaces`. Use the [PR template](.github/pull_request_template.md) to explain the change and how you verified it.
+2. For user-visible changes, add a short entry under the current `-SNAPSHOT` heading in the [changelog](CHANGELOG.md). Update the [README](README.md) if usage or requirements change. Leave version numbers to the maintainer.
+3. After at least one other developer approves, the maintainer selects **Squash and merge** and checks the final commit message. Each PR becomes one commit on `main`. Contributors can keep their individual commits during review.
+
+## Releases
+
+The maintainer chooses versions using [Semantic Versioning](https://semver.org/). This example publishes `0.11.0` and starts work on `0.12.0`.
+
+1. Create `release/0.11.0` from `main`. Set the README version to `0.11.0` and change the changelog heading to `## [0.11.0] - YYYY-MM-DD` using the release date. Verify that Xcode's `MARKETING_VERSION` is `0.11.0` in both Debug and Release.
+2. Build and test the release, then **Squash and merge** the release PR into `main`.
+3. Tag the resulting squash commit on `main` as `v0.11.0`. Build the distribution from that tag and publish it as a GitHub Release. The release branch can now be deleted.
+4. Open a separate PR from `chore/next-version`. Set the README version to `0.12.0-SNAPSHOT`, add a new `## [0.12.0-SNAPSHOT]` heading above the released entries, and set Xcode's `MARKETING_VERSION` to `0.12.0`.
